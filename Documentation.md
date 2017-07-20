@@ -1,4 +1,5 @@
-A simple plugin to add [JSON Web Token (JWT)](https://tools.ietf.org/html/rfc7519) Authentication to the WP REST API.
+A simple plugin to add [JSON Web Token (JWT)](https://tools.ietf.org/html/rfc7519) Authentication to the WP REST API. Based on the plugin by [Tmeister](https://github.com/Tmeister/wp-api-jwt-auth) which now seems abandoned. 
+This plugin has been almost completely rewritten from the ground up and should be 100% compatible with the WordPress-Core PHP standard using [Tigerton plugin boilerplate](http://xprmnt.tigerton.se/).
 
 To know more about JSON Web Tokens, please visit [http://jwt.io](http://jwt.io).
 
