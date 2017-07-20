@@ -90,7 +90,7 @@ Endpoint | HTTP Verb
 */wp-json/simple-jwt-authentication/v1/token/revoke* | POST
 */wp-json/simple-jwt-authentication/v1/token/resetpassword* | POST
 
-##Usage
+## Usage
 ### /wp-json/simple-jwt-authentication/v1/token
 
 This is the entry point for the JWT Authentication.
@@ -162,7 +162,7 @@ Host: server.example.com
 Authorization: Bearer mF_s9.B5f-4.1JqM
 ```
 
-###Errors
+### Errors
 
 If the token is invalid an error will be returned. Here are some samples of errors:
 
