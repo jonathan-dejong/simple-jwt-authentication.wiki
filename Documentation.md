@@ -31,7 +31,7 @@ RewriteRule ^(.*) - [E=HTTP_AUTHORIZATION:%1]
 
 #### WPEngine
 
-To enable this option you'll need to edit your **.htaccess** file by adding the following (see https://github.com/Tmeister/wp-api-jwt-auth/issues/1):
+To enable this option you'll need to edit your **.htaccess** file by adding the following:
 
 ```
 SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=$1
