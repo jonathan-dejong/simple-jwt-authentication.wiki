@@ -223,11 +223,11 @@ Valid Token Response:
 }
 ```
 
-##Available Hooks
+## Available Hooks
 
 The **wp-api-jwt-auth** is dev friendly and has five filters available to override the default settings.
 
-####jwt_auth_cors_allow_headers
+#### jwt_auth_cors_allow_headers
 
 The **jwt_auth_cors_allow_headers** allows you to modify the available headers when the CORs support is enabled.
 
@@ -237,7 +237,7 @@ Default Value:
 'Access-Control-Allow-Headers, Content-Type, Authorization'
 ```
 
-###jwt_auth_not_before
+### jwt_auth_not_before
 
 The **jwt_auth_not_before** allows you to change the [**nbf**](https://tools.ietf.org/html/rfc7519#section-4.1.5) value before the token is created.
 
@@ -247,7 +247,7 @@ Default Value:
 Creation time - time()
 ```
 
-###jwt_auth_expire
+### jwt_auth_expire
 
 The **jwt_auth_expire** allows you to change the value [**exp**](https://tools.ietf.org/html/rfc7519#section-4.1.4) before the token is created.
 
@@ -257,7 +257,7 @@ Default Value:
 time() + (DAY_IN_SECONDS * 7)
 ```
 
-###jwt_auth_token_before_sign
+### jwt_auth_token_before_sign
 
 The **jwt_auth_token_before_sign** allows you to modify all the token data before to be encoded and signed.
 
@@ -279,7 +279,7 @@ $token = array(
 );
 ```
 
-###jwt_auth_token_before_dispatch
+### jwt_auth_token_before_dispatch
 The **jwt_auth_token_before_dispatch** allows you to modify all the response array before to dispatch it to the client.
 
 Default value:
@@ -296,7 +296,7 @@ $data = array(
 );
 ```
 
-##Credits
+## Credits
 [WP REST API V2](http://v2.wp-api.org/)
 
 [PHP-JWT from firebase](https://github.com/firebase/php-jwt)
