@@ -135,7 +135,7 @@ Once you get the token, you must store it somewhere in your application, e.g. in
 
 From this point, you should pass this token to every API call.
 
-###Sample call using the Authorization header using Promises in ES2016###
+#### Sample call using the Authorization header using Promises in ES2016
 
 ```javascript
 var request = new Request(apiURL + '/wp-json/simple-jwt-authentication/v1/token/validate', {
@@ -159,7 +159,7 @@ fetch(request).then(response => {
 })
 ```
 
-###Sample call using PHP cURL###
+#### Sample call using PHP cURL
 ```php
 <?php
 
@@ -191,7 +191,7 @@ if ($err) {
 }
 ```
 
-###Sample call using cURL###
+#### Sample call using cURL
 ```
 curl -X POST \
   http://sample.com/wp-json/simple-jwt-authentication/v1/token/validate \
@@ -200,7 +200,7 @@ curl -X POST \
 
 ```
 
-###Sample call using NodeJS Native###
+#### Sample call using NodeJS Native
 ```javascript
 var http = require("http");
 
