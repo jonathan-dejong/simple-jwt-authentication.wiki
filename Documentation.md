@@ -135,7 +135,7 @@ Once you get the token, you must store it somewhere in your application, e.g. in
 
 From this point, you should pass this token to every API call.
 
-Sample call using the Authorization header using Promises in ES2016:
+###Sample call using the Authorization header using Promises in ES2016###
 
 ```javascript
 var request = new Request(apiURL + '/wp-json/simple-jwt-authentication/v1/token/validate', {
@@ -159,7 +159,7 @@ fetch(request).then(response => {
 })
 ```
 
-Sample call using PHP cURL:
+###Sample call using PHP cURL###
 ```php
 <?php
 
@@ -189,6 +189,48 @@ if ($err) {
 } else {
   echo $response;
 }
+```
+
+###Sample call using cURL###
+```
+curl -X POST \
+  http://sample.com/wp-json/simple-jwt-authentication/v1/token/validate \
+  -H 'bearer: token' \
+  -H 'cache-control: no-cache' \
+
+```
+
+###Sample call using NodeJS Native###
+```javascript
+var http = require("http");
+
+var options = {
+  "method": "POST",
+  "hostname": "sample.com",
+  "port": null,
+  "path": "/wp-json/simple-jwt-authentication/v1/token/validate",
+  "headers": {
+    "bearer": "token",
+    "cache-control": "no-cache",
+    "postman-token": "79b77271-c74e-c34a-da6f-4f99809cec01"
+  }
+};
+
+var req = http.request(options, function (res) {
+  var chunks = [];
+
+  res.on("data", function (chunk) {
+    chunks.push(chunk);
+  });
+
+  res.on("end", function () {
+    var body = Buffer.concat(chunks);
+    console.log(body.toString());
+  });
+});
+
+req.end();
+
 ```
 
 The **Simple JWT Authentication** will intercept every call to the server and will look for the authorization header, if the authorization header is present, it will try to decode the token and will set the user according with the data stored in it.
