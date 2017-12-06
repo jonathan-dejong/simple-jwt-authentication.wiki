@@ -159,6 +159,24 @@ fetch(request).then(response => {
 })
 ```
 
+#### Sample call using jQuery
+```javascript
+var settings = {
+  "async": true,
+  "crossDomain": true,
+  "url": "http://sample.com/wp-json/simple-jwt-authentication/v1/token/validate",
+  "method": "POST",
+  "headers": {
+    "bearer": "token",
+    "cache-control": "no-cache",
+  }
+}
+
+$.ajax(settings).done(function (response) {
+  console.log(response);
+});
+```
+
 #### Sample call using PHP cURL
 ```php
 <?php
@@ -212,7 +230,6 @@ var options = {
   "headers": {
     "bearer": "token",
     "cache-control": "no-cache",
-    "postman-token": "79b77271-c74e-c34a-da6f-4f99809cec01"
   }
 };
 
