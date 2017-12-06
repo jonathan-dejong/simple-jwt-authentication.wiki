@@ -176,7 +176,6 @@ curl_setopt_array($curl, array(
   CURLOPT_HTTPHEADER => array(
     "bearer: token",
     "cache-control: no-cache",
-    "postman-token: af602a6a-09e8-2609-d749-55469871e6a9"
   ),
 ));
 
