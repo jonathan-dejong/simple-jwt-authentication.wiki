@@ -159,6 +159,39 @@ fetch(request).then(response => {
 })
 ```
 
+Sample call using PHP cURL:
+```php
+<?php
+
+$curl = curl_init();
+
+curl_setopt_array($curl, array(
+  CURLOPT_URL => "http://sample.com/wp-json/simple-jwt-authentication/v1/token/validate",
+  CURLOPT_RETURNTRANSFER => true,
+  CURLOPT_ENCODING => "",
+  CURLOPT_MAXREDIRS => 10,
+  CURLOPT_TIMEOUT => 30,
+  CURLOPT_HTTP_VERSION => CURL_HTTP_VERSION_1_1,
+  CURLOPT_CUSTOMREQUEST => "POST",
+  CURLOPT_HTTPHEADER => array(
+    "bearer: token",
+    "cache-control: no-cache",
+    "postman-token: af602a6a-09e8-2609-d749-55469871e6a9"
+  ),
+));
+
+$response = curl_exec($curl);
+$err = curl_error($curl);
+
+curl_close($curl);
+
+if ($err) {
+  echo "cURL Error #:" . $err;
+} else {
+  echo $response;
+}
+```
+
 The **Simple JWT Authentication** will intercept every call to the server and will look for the authorization header, if the authorization header is present, it will try to decode the token and will set the user according with the data stored in it.
 
 If the token is valid, the API call flow will continue as always.
