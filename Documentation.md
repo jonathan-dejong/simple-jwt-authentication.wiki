@@ -326,9 +326,21 @@ Valid Token Response:
 
 ### /wp-json/simple-jwt-authentication/v1/token/refresh
 
-This is a simple helper endpoint to refresh an existing valid token; you only will need to make a POST request sending the Authorization header. Please note that this must be called *before* the token would expire as it relies on the existing validation to create a new one.
+You may want to renew an active's user token that's about to expire.
 
-Valid Token Response is the same as when creating a new token.
+This endpoint receives an active token, and returns a new token with an updated expiry timestamp, or error if the token is invalid.
+
+Valid Token Response:
+```
+{
+    "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOlwvXC9qd3QuZGV2IiwiaWF0IjoxNDM4NTcxMDUwLCJuYmYiOjE0Mzg1NzEwNTAsImV4cCI6MTQzOTE3NTg1MCwiZGF0YSI6eyJ1c2VyIjp7ImlkIjoiMSJ9fX0.YNe6AyWW4B7ZwfFE5wJ0O6qQ8QFcYizimDmBy6hCH_8",
+    "user_display_name": "admin",
+    "user_email": "admin@localhost.dev",
+    "user_nicename": "admin",
+    "user_id": 1,
+    "token_expires": 12000
+}
+```
 
 ## Available Hooks
 
