@@ -97,8 +97,8 @@ Endpoint | HTTP Verb
 */wp-json/simple-jwt-authentication/v1/token* | POST
 */wp-json/simple-jwt-authentication/v1/token/validate* | POST
 */wp-json/simple-jwt-authentication/v1/token/revoke* | POST
-*/wp-json/simple-jwt-authentication/v1/token/resetpassword* | POST
 */wp-json/simple-jwt-authentication/v1/token/refresh* | POST
+*/wp-json/simple-jwt-authentication/v1/token/resetpassword* | POST
 
 ## Usage
 ### /wp-json/simple-jwt-authentication/v1/token
