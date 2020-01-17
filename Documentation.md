@@ -24,7 +24,7 @@ So, to use the **Simple JWT Authentication** you need to install and activate [W
 
 **Minimum PHP version: 5.3.0**
 
-### Eable PHP HTTP Authorization Header 
+### Enable PHP HTTP Authorization Header 
 
 #### Shared Hosts
 
@@ -98,6 +98,7 @@ Endpoint | HTTP Verb
 */wp-json/simple-jwt-authentication/v1/token/validate* | POST
 */wp-json/simple-jwt-authentication/v1/token/revoke* | POST
 */wp-json/simple-jwt-authentication/v1/token/resetpassword* | POST
+*/wp-json/simple-jwt-authentication/v1/token/refresh* | POST
 
 ## Usage
 ### /wp-json/simple-jwt-authentication/v1/token
@@ -322,6 +323,12 @@ Valid Token Response:
   }
 }
 ```
+
+### /wp-json/simple-jwt-authentication/v1/token/refresh
+
+This is a simple helper endpoint to refresh an existing valid token; you only will need to make a POST request sending the Authorization header. Please note that this must be called *before* the token would expire as it relies on the existing validation to create a new one.
+
+Valid Token Response is the same as when creating a new token.
 
 ## Available Hooks
 
